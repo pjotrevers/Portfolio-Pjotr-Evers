@@ -1,0 +1,168 @@
+body {
+margin: 0px;
+padding: 0;
+box-sizing: border-box;
+background-color: #131314;
+color: #E3E3E3;
+font-family: "Google Sans Flex", sans-serif;
+}
+
+.header {
+display: flex;
+align-items: center;
+justify-content: space-between;
+text-align: center;
+font-size: 20px;
+font-weight: bold;
+padding: 10px 20px;
+border-bottom: 1px solid #E3E3E3;
+}
+
+.h1 {
+font-weight: 500;
+font-size: 20px;
+}
+
+.summary {
+display: flex;
+justify-content: center;
+align-items: center;
+width: 28px;
+height: 28px;
+padding: 12px;
+border-radius: 16px;
+background-color: #1E1F20;
+}
+
+.nav-mobile {
+display: block;
+position: absolute;
+left: 0;
+right: 0;
+z-index: 1;
+background-color: #1E1F20;
+border-radius: 22px;
+margin: 10px;
+}
+
+.nav-list-mobile {
+list-style: none;
+width: 100%;
+box-sizing: border-box;
+margin: 0;
+padding: 6px;
+}
+
+.nav-item-mobile {
+list-style-type: none;
+text-decoration: none;
+}
+
+.a-item-mobile {
+display: block;
+width: 100%;
+box-sizing: border-box;
+border-radius: 16px;
+text-align: left;
+text-decoration: none;
+color: #E3E3E3;
+padding: 16px;
+}
+
+.nav-index-item-mobile {
+margin-bottom: 12px;
+border-radius: 16px;
+}
+
+.nav-over-mij-item-mobile {
+margin-top: 12px;
+margin-bottom: 12px;
+border-radius: 16px;
+}
+
+.nav-projecten-item-mobile {
+margin-top: 12px;
+margin-bottom: 12px;
+border-radius: 16px;
+}
+
+.nav-email-item-mobile {
+margin-top: 12px;
+border-radius: 16px;
+background-color: #3D7BFF;
+}
+
+.actieve-nav-item-mobile {
+background-color: #282A2C;
+}
+
+.nav-desktop {
+display: none;
+}
+
+@media screen and (min-width: 768px) {
+
+    .details {
+    display: none;
+    }
+
+    .nav-desktop {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #1E1F20;
+    border-radius: 22px;
+    }
+
+    .nav-list-desktop {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    margin: 0;
+    padding: 6px;
+    gap: 6px;
+    }
+
+    .nav-item-desktop {
+    list-style: none;
+    }
+
+    .nav-item-desktop:hover {
+    background-color: #282A2C;
+    border-radius: 16px;
+    transition: background-color 0.2s ease;
+    }
+
+    .a-item-desktop {
+    display: block;
+    border-radius: 16px;
+    text-decoration: none;
+    color: #E3E3E3;
+    padding: 9px 13px;
+    }
+
+    .actieve-nav-item-desktop {
+    background-color: #282A2C;
+    border-radius: 16px;
+    }
+
+    .nav-email-item-desktop {
+    margin-left: 4px;
+    }
+
+    .nav-email-item-desktop{
+    background-color: #3D7BFF;
+    border-radius: 16px;
+    transition: transform 0.2s ease;
+    }
+
+    .nav-email-item-desktop:hover {
+    transition: transform 0.5s ease;
+    transform: scale(1.1);
+    background-color: #3D7BFF;
+    }
+}
+
+main {
+    margin: 10px;
+}
