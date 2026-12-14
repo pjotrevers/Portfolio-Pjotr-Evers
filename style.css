@@ -13,7 +13,7 @@ align-items: center;
 justify-content: space-between;
 text-align: center;
 font-size: 20px;
-font-weight: bold;
+font-weight: 500;
 padding: 10px 20px;
 border-bottom: 1px solid #E3E3E3;
 }
@@ -51,6 +51,7 @@ width: 100%;
 box-sizing: border-box;
 margin: 0;
 padding: 6px;
+gap: 6px;
 }
 
 .nav-item-mobile {
@@ -65,12 +66,18 @@ box-sizing: border-box;
 border-radius: 16px;
 text-align: left;
 text-decoration: none;
-color: #E3E3E3;
 padding: 16px;
+color: #9AA0A6;
 }
 
 .nav-index-item-mobile {
 margin-bottom: 12px;
+border-radius: 16px;
+}
+
+.actieve-nav-item-mobile {
+background-color: #282A2C;
+color:#E3E3E3;
 border-radius: 16px;
 }
 
@@ -80,10 +87,18 @@ margin-bottom: 12px;
 border-radius: 16px;
 }
 
-.nav-projecten-item-mobile {
+.a-over-mij-item-mobile {
+color: #9AA0A6;
+}
+
+.nav-mijn-werk-item-mobile {
 margin-top: 12px;
 margin-bottom: 12px;
 border-radius: 16px;
+}
+
+.a-mijn-werk-item-mobile {
+color: #9AA0A6;
 }
 
 .nav-email-item-mobile {
@@ -92,8 +107,8 @@ border-radius: 16px;
 background-color: #3D7BFF;
 }
 
-.actieve-nav-item-mobile {
-background-color: #282A2C;
+.a-email-item-mobile {
+color: #E3E3E3;
 }
 
 .nav-desktop {
@@ -141,28 +156,56 @@ display: none;
     padding: 9px 13px;
     }
 
+    .a-index-item-desktop {
+    color: #9AA0A6;
+    }
+
     .actieve-nav-item-desktop {
     background-color: #282A2C;
     border-radius: 16px;
     }
 
-    .nav-email-item-desktop {
-    margin-left: 4px;
+    .actieve-a-item-desktop {
+    color: #E3E3E3;
     }
 
-    .nav-email-item-desktop{
+    .a-mijn-werk-item-desktop {
+    color: #9AA0A6;
+    }
+
+    .a-over-mij-item-desktop {
+    color: #9AA0A6;
+    }
+
+    .nav-email-item-desktop {
     background-color: #3D7BFF;
     border-radius: 16px;
     transition: transform 0.2s ease;
     }
 
+    .a-email-item-desktop {
+    color: #E3E3E3;
+    }
+
     .nav-email-item-desktop:hover {
-    transition: transform 0.5s ease;
-    transform: scale(1.1);
+    transition: transform 0.3s ease;
+    transform: scale(1.2);
     background-color: #3D7BFF;
     }
 }
 
 main {
     margin: 10px;
+}
+
+.page-title {
+    color: #3D7BFF;
+    font-size: 64px;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.title-description {
+    font-size: 18px;
+    margin-bottom: 30px;
 }
