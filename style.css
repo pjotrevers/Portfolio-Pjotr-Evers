@@ -35,34 +35,19 @@ background-color: #1E1F20;
 }
 
 .nav-mobile {
-display: block;
+display: flex;
+flex-direction: column;
 position: absolute;
 left: 0;
 right: 0;
-z-index: 1;
 background-color: #1E1F20;
 border-radius: 22px;
 margin: 10px;
-}
-
-.nav-list-mobile {
-list-style: none;
-width: 100%;
-box-sizing: border-box;
-margin: 0;
 padding: 6px;
-gap: 6px;
+gap: 12px;
 }
 
-.nav-item-mobile {
-list-style-type: none;
-text-decoration: none;
-}
-
-.a-item-mobile {
-display: block;
-width: 100%;
-box-sizing: border-box;
+.nav-mobile-link {
 border-radius: 16px;
 text-align: left;
 text-decoration: none;
@@ -70,44 +55,13 @@ padding: 16px;
 color: #9AA0A6;
 }
 
-.nav-index-item-mobile {
-margin-bottom: 12px;
-border-radius: 16px;
-}
-
-.actieve-nav-item-mobile {
+.active-link {
 background-color: #282A2C;
-color:#E3E3E3;
-border-radius: 16px;
+color: #E3E3E3;
 }
 
-.nav-over-mij-item-mobile {
-margin-top: 12px;
-margin-bottom: 12px;
-border-radius: 16px;
-}
-
-.a-over-mij-item-mobile {
-color: #9AA0A6;
-}
-
-.nav-mijn-werk-item-mobile {
-margin-top: 12px;
-margin-bottom: 12px;
-border-radius: 16px;
-}
-
-.a-mijn-werk-item-mobile {
-color: #9AA0A6;
-}
-
-.nav-email-item-mobile {
-margin-top: 12px;
-border-radius: 16px;
+.email-link {
 background-color: #3D7BFF;
-}
-
-.a-email-item-mobile {
 color: #E3E3E3;
 }
 
@@ -127,70 +81,37 @@ display: none;
     justify-content: center;
     background-color: #1E1F20;
     border-radius: 22px;
-    }
-
-    .nav-list-desktop {
-    display: flex;
-    align-items: center;
-    list-style: none;
-    margin: 0;
     padding: 6px;
     gap: 6px;
     }
 
-    .nav-item-desktop {
-    list-style: none;
+    .nav-desktop-link {
+    border-radius: 16px;
+    text-decoration: none;
+    color: #9AA0A6;
+    padding: 9px 13px;
     }
 
-    .nav-item-desktop:hover {
+    .nav-desktop-link:hover {
     background-color: #282A2C;
     border-radius: 16px;
     transition: background-color 0.2s ease;
     }
 
-    .a-item-desktop {
-    display: block;
-    border-radius: 16px;
-    text-decoration: none;
-    color: #E3E3E3;
-    padding: 9px 13px;
-    }
-
-    .a-index-item-desktop {
-    color: #9AA0A6;
-    }
-
-    .actieve-nav-item-desktop {
-    background-color: #282A2C;
-    border-radius: 16px;
-    }
-
-    .actieve-a-item-desktop {
+    .active-link {
     color: #E3E3E3;
     }
 
-    .a-mijn-werk-item-desktop {
-    color: #9AA0A6;
-    }
-
-    .a-over-mij-item-desktop {
-    color: #9AA0A6;
-    }
-
-    .nav-email-item-desktop {
+    .email-link {
     background-color: #3D7BFF;
-    border-radius: 16px;
+    color: #E3E3E3;
     transition: transform 0.2s ease;
     }
 
-    .a-email-item-desktop {
-    color: #E3E3E3;
-    }
-
-    .nav-email-item-desktop:hover {
-    transition: transform 0.3s ease;
-    transform: scale(1.2);
-    background-color: #3D7BFF;
+    .email-link:hover {
+    transition: transform 0.2s ease;
+    transform: scale(1.05);
+    background-color: #588dff;
     }
 }
 
